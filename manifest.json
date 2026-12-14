@@ -1,0 +1,19 @@
+{
+  "id": "focus-timer",
+  "name": "Focus timer",
+  "version": "1.0.0",
+  "minAppVersion": "0.1.0",
+  "description": "A study timer in your sidebar: 25 minutes on, 5 off. Each finished session can be written to a note.",
+  "author": "Burble",
+  "authorUrl": "https://github.com/Tydooloo/burble-plugins",
+  "icon": "timer",
+  "kind": "app",
+  "permissions": ["notes:create"],
+  "app": {
+    "label": "Focus",
+    "commands": [
+      { "id": "start", "name": "Start a focus session" },
+      { "id": "stop", "name": "Stop the timer" }
+    ]
+  }
+}
